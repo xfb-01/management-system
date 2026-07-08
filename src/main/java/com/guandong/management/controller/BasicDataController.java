@@ -1,6 +1,7 @@
 package com.guandong.management.controller;
 
 import com.guandong.management.model.College;
+import com.guandong.management.model.ClassInfo;
 import com.guandong.management.model.Major;
 import com.guandong.management.service.BasicDataStore;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -16,6 +17,7 @@ import java.util.List;
 public class BasicDataController {
     private final BasicDataStore<College> colleges = new BasicDataStore<>();
     private final BasicDataStore<Major> majors = new BasicDataStore<>();
+    private final BasicDataStore<ClassInfo> classes = new BasicDataStore<>();
 
     public BasicDataController() {
         College college = new College();
@@ -34,6 +36,17 @@ public class BasicDataController {
         major.setLengthOfSchooling(3);
         major.setStatus("0");
         majors.add(major);
+
+        ClassInfo classInfo = new ClassInfo();
+        classInfo.setCode("CLS001");
+        classInfo.setName("计应2401班");
+        classInfo.setCollegeId(1L);
+        classInfo.setMajorId(1L);
+        classInfo.setGrade("2024");
+        classInfo.setHeadTeacher("孙鹏");
+        classInfo.setStudentCount(45);
+        classInfo.setStatus("0");
+        classes.add(classInfo);
     }
 
     @GetMapping("/colleges")
@@ -54,5 +67,15 @@ public class BasicDataController {
     @PostMapping("/majors")
     public Major addMajor(@RequestBody Major major) {
         return majors.add(major);
+    }
+
+    @GetMapping("/classes")
+    public List<ClassInfo> listClasses() {
+        return classes.list();
+    }
+
+    @PostMapping("/classes")
+    public ClassInfo addClass(@RequestBody ClassInfo classInfo) {
+        return classes.add(classInfo);
     }
 }

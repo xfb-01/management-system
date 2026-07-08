@@ -7,3 +7,8 @@
 ### 变更内容 — 新增基础记录模型、学院模型、专业模型、内存数据存储类、基础数据接口和异常处理类，更新 `README.md`，新增 `docs/第三天小组记录.md`
 ### 原因 — 按第三天计划开始实现学院管理和专业管理基础接口，并记录当天小组过程
 ### 影响范围 — 影响学院、专业基础接口和第三天过程文档
+
+## 2026-07-08 19:29 - 补充班级基础接口
+### 变更内容 — 新增 `src/main/java/com/guandong/management/model/ClassInfo.java`，在 `src/main/java/com/guandong/management/controller/BasicDataController.java` 中增加班级列表和新增接口，并更新 `docs/第三天小组记录.md` 的班级完成情况
+### 原因 — 按第三天分工补充莫东连负责的班级基础模型和班级接口
+### 影响范围 — 影响 `/api/classes` 班级基础接口和基础数据初始化内容
