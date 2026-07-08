@@ -12,3 +12,8 @@
 ### 变更内容 — 新增 `src/main/java/com/guandong/management/model/ClassInfo.java`，在 `src/main/java/com/guandong/management/controller/BasicDataController.java` 中增加班级列表和新增接口，并更新 `docs/第三天小组记录.md` 的班级完成情况
 ### 原因 — 按第三天分工补充莫东连负责的班级基础模型和班级接口
 ### 影响范围 — 影响 `/api/classes` 班级基础接口和基础数据初始化内容
+
+## 2026-07-08 19:30 - 补充学生班级衔接计划
+### 变更内容 — 新增 `docs/陈莉丹-学生班级衔接计划.md`，并更新 `docs/第三天小组记录.md` 的学生模块完成情况
+### 原因 — 按第三天分工补充陈莉丹负责的学生字段与班级关联衔接计划
+### 影响范围 — 影响第三天过程文档和后续学生模块开发依据，不影响运行代码
