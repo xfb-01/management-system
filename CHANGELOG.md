@@ -17,3 +17,8 @@
 ### 变更内容 — 新增 `docs/陈莉丹-学生班级衔接计划.md`，并更新 `docs/第三天小组记录.md` 的学生模块完成情况
 ### 原因 — 按第三天分工补充陈莉丹负责的学生字段与班级关联衔接计划
 ### 影响范围 — 影响第三天过程文档和后续学生模块开发依据，不影响运行代码
+
+## 2026-07-08 23:12 - 修复首页无法查看问题
+### 变更内容 — 新增 `src/main/resources/static/index.html`、`src/main/resources/static/styles.css`、`src/main/resources/static/app.js`，为学院、专业、班级模块提供可视化页面；更新 `src/main/java/com/guandong/management/controller/BasicDataController.java`，补充统计、关键字查询和删除接口；更新 `src/main/java/com/guandong/management/service/BasicDataStore.java`，支持查询、更新、删除和重复编号校验
+### 原因 — 根路径 `/` 缺少静态首页会显示 Whitelabel 404，旧前端资源还依赖当前后端没有实现的统计和删除接口，导致项目无法通过浏览器正常查看和测试
+### 影响范围 — 影响首页访问、学院管理、专业管理、班级管理的查询、新增、编辑、删除和统计展示，不涉及教师、学生模块
